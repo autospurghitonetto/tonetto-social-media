@@ -1,0 +1,12 @@
+{
+  "categoria": "Il nostro lavoro",
+  "hook1": "I liquami ritirati",
+  "hook2": "dove finiscono?",
+  "scene": [
+    {"titolo": "Dalla fossa alla cisterna", "testo": "Con la pompa dell'autospurgo i liquami passano nella cisterna chiusa del mezzo: niente contatto, niente dispersioni."},
+    {"titolo": "In viaggio col formulario", "testo": "Ogni carico ha il suo formulario: indica chi produce il rifiuto, chi lo trasporta e a quale impianto è diretto."},
+    {"titolo": "Solo impianti autorizzati", "testo": "Il carico si scarica solo in impianti autorizzati a trattare rifiuti liquidi. Mai in un tombino o in un fosso."},
+    {"titolo": "Trattamento e depurazione", "testo": "All'impianto i liquami vengono trattati: i fanghi si separano e l'acqua viene depurata prima di tornare all'ambiente."}
+  ],
+  "chiusura": "Tracciati dall'inizio alla fine"
+}
