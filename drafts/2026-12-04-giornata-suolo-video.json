@@ -1,0 +1,12 @@
+{
+  "categoria": "Giornata mondiale del suolo",
+  "hook1": "5 dicembre:",
+  "hook2": "difendi il suolo",
+  "scene": [
+    {"titolo": "Il suolo ci nutre", "testo": "Secondo la FAO il 95% del nostro cibo viene dal suolo, e 2-3 cm di terreno possono richiedere fino a 1.000 anni."},
+    {"titolo": "Fossa sempre in ordine", "testo": "Una fossa piena o che perde disperde liquami nel terreno: svuotatela con regolarità e controllatela."},
+    {"titolo": "Niente oli a terra", "testo": "Oli, solventi e vernici non vanno versati in giardino né nei tombini: portateli all'isola ecologica."},
+    {"titolo": "Solo ditte autorizzate", "testo": "I liquami vanno ritirati da trasportatori autorizzati e trattati in impianti idonei, mai scaricati nei campi."}
+  ],
+  "chiusura": "Proteggiamo il suolo insieme"
+}
