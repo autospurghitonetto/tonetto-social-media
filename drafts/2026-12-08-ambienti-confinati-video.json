@@ -1,0 +1,12 @@
+{
+  "categoria": "Il nostro lavoro",
+  "hook1": "Ambienti confinati",
+  "hook2": "come si lavora",
+  "scene": [
+    {"titolo": "Prima si misura l'aria", "testo": "Vasche, pozzi e cisterne possono contenere gas pericolosi o poco ossigeno: prima di entrare si controlla con il rilevatore."},
+    {"titolo": "Attrezzatura pronta", "testo": "Imbracatura e sistema di recupero sono già montati all'ingresso, per poter riportare fuori l'operatore in sicurezza."},
+    {"titolo": "Mai da soli", "testo": "Un collega resta sempre all'esterno, in contatto con chi lavora dentro e pronto a dare l'allarme."},
+    {"titolo": "Persone formate", "testo": "Ci lavora solo personale formato e addestrato, con DPI controllati e una procedura chiara decisa prima di iniziare."}
+  ],
+  "chiusura": "Sicurezza prima di tutto"
+}
