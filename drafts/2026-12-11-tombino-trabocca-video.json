@@ -1,0 +1,12 @@
+{
+  "categoria": "Domande frequenti",
+  "hook1": "Tombino che",
+  "hook2": "trabocca?",
+  "scene": [
+    {"titolo": "Prima di tutto", "testo": "Non usate WC, lavatrice e lavandini: altra acqua peggiora la situazione. State lontani da acqua sporca e liquami."},
+    {"titolo": "È sulla strada?", "testo": "Se il tombino è sulla strada pubblica, segnalatelo al Comune o al gestore della rete fognaria."},
+    {"titolo": "È in casa o in cortile?", "testo": "Pozzetti e scarichi privati sono del proprietario o del condominio: in questo caso serve un autospurgo."},
+    {"titolo": "Cosa facciamo noi", "testo": "Spurgo con acqua ad alta pressione e aspirazione e, se serve, videoispezione per trovare la causa dell'ostruzione."}
+  ],
+  "chiusura": "Problemi di scarico? Chiamateci"
+}
