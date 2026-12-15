@@ -1,0 +1,11 @@
+{
+  "categoria": "Il nostro lavoro",
+  "hook1": "Arriva lo spurgo?",
+  "hook2": "3 cose da fare",
+  "scene": [
+    {"titolo": "Spazio per il mezzo", "testo": "L'autospurgo è un mezzo grande: lasciate libero il passaggio e un posto vicino ai pozzetti, senza auto in mezzo."},
+    {"titolo": "Pozzetti a vista", "testo": "Indicateci dove sono chiusini e pozzetti e liberateli da vasi, ghiaia o tappeti: si lavora prima e meglio."},
+    {"titolo": "Informazioni utili", "testo": "Raccontateci cosa succede (odori, scarichi lenti, acqua che risale) e quando è stato fatto l'ultimo intervento."}
+  ],
+  "chiusura": "Al resto pensiamo noi!"
+}
