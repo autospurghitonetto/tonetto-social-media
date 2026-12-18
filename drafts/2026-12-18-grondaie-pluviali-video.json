@@ -1,0 +1,11 @@
+{
+  "categoria": "Stagione e domande frequenti",
+  "hook1": "Grondaie e pluviali",
+  "hook2": "3 segnali in inverno",
+  "scene": [
+    {"titolo": "L'acqua trabocca", "testo": "Quando piove l'acqua scende dal bordo della grondaia invece che nel pluviale? Foglie e sporco la stanno bloccando."},
+    {"titolo": "Muri e piedi bagnati", "testo": "Macchie di umidità sulla facciata o pozzanghere alla base del pluviale: l'acqua non va dove dovrebbe."},
+    {"titolo": "Il pozzetto risale", "testo": "Se l'acqua risale dal pozzetto a terra, il tubo interrato può essere intasato: lì serve uno spurgo."}
+  ],
+  "chiusura": "Piogge d'inverno? Ci pensiamo noi!"
+}
