@@ -1,0 +1,12 @@
+{
+  "categoria": "Il nostro lavoro",
+  "hook1": "Com'è fatto",
+  "hook2": "un autospurgo?",
+  "scene": [
+    {"titolo": "La cisterna", "testo": "Un serbatoio chiuso e a tenuta: raccoglie liquami e fanghi aspirati e li trasporta senza perdite."},
+    {"titolo": "La pompa del vuoto", "testo": "Crea la depressione che aspira acqua, fanghi e detriti da fosse, pozzetti e caditoie."},
+    {"titolo": "L'acqua ad alta pressione", "testo": "Un getto d'acqua esce dall'ugello in fondo al tubo e stacca incrostazioni e sporco dalle condotte."},
+    {"titolo": "Il naspo e i tubi", "testo": "Il tubo si srotola dal naspo e scende nelle tubazioni, anche lontano dal punto in cui si ferma il mezzo."}
+  ],
+  "chiusura": "Un mezzo, tanti interventi!"
+}
