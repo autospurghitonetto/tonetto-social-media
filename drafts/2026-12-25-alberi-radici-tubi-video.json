@@ -1,0 +1,11 @@
+{
+  "categoria": "Stagione e domande frequenti",
+  "hook1": "Albero in giardino?",
+  "hook2": "Occhio ai tubi!",
+  "scene": [
+    {"titolo": "Prima di scavare", "testo": "Volete piantare in giardino l'albero di Natale o una nuova pianta? Prima controllate dove passano tubi, pozzetti e fossa."},
+    {"titolo": "Lontano dagli scarichi", "testo": "Le radici cercano acqua e umidità: col tempo possono entrare nelle giunture dei tubi e intasarli. Meglio piantare lontano."},
+    {"titolo": "I segnali delle radici", "testo": "Scarichi lenti che tornano spesso, gorgoglii, acqua che risale dai pozzetti: le radici potrebbero essere già nel tubo."}
+  ],
+  "chiusura": "Radici nei tubi? Chiamateci!"
+}
