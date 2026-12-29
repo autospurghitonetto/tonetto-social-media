@@ -1,0 +1,12 @@
+{
+  "categoria": "Il nostro lavoro",
+  "hook1": "Caditoie pulite:",
+  "hook2": "come si fa?",
+  "scene": [
+    {"titolo": "Si apre la griglia", "testo": "Si solleva la griglia della caditoia o del grigliato e si tolgono a mano foglie, rami e rifiuti più grandi."},
+    {"titolo": "Si aspira il pozzetto", "testo": "Con il tubo dell'autospurgo si aspirano fango, sabbia e detriti depositati sul fondo del pozzetto."},
+    {"titolo": "Si lava il tubo", "testo": "Un getto d'acqua ad alta pressione libera il tubo di collegamento fino alla rete, senza scavi."},
+    {"titolo": "Si prova lo scarico", "testo": "Si versa acqua per controllare che defluisca bene, poi si rimette la griglia al suo posto."}
+  ],
+  "chiusura": "Strade e piazzali senza ristagni!"
+}
