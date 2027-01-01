@@ -1,0 +1,11 @@
+{
+  "categoria": "Stagione e domande frequenti",
+  "hook1": "Buoni propositi",
+  "hook2": "per gli scarichi",
+  "scene": [
+    {"titolo": "Segnate le scadenze", "testo": "Annotate in calendario la data dell'ultimo svuotamento di fossa, Imhoff o degrassatore: saprete quando è il momento di richiamare."},
+    {"titolo": "Sapere dove sono", "testo": "Fate una foto a chiusini e pozzetti di casa e segnate dove si trovano: in caso di emergenza si interviene prima."},
+    {"titolo": "Controllare subito", "testo": "Scarico lento, gorgoglii o cattivi odori? Fateli vedere subito: aspettare spesso peggiora l'intasamento."}
+  ],
+  "chiusura": "Buon 2027 da tutti noi!"
+}
